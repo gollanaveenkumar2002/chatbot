@@ -1,0 +1,19 @@
+{
+  "responses": {
+    "phishing": "Phishing is a social engineering attack where hackers impersonate trusted sources to steal data.",
+    "malware": "Malware includes viruses, worms, trojans, and spyware—designed to harm or steal information.",
+    "ransomware": "Ransomware encrypts your files and demands payment for decryption.",
+    "firewall": "A firewall acts as a barrier that filters safe and unsafe traffic entering or leaving a network.",
+    "password": "Use at least 12+ characters, mixed symbols, numbers, and uppercase letters for strong passwords.",
+    "2fa": "2FA (Two-Factor Authentication) adds an extra security step beyond just a password.",
+    "virus": "A computer virus attaches to files and spreads when the file is run.",
+    "trojan": "A Trojan disguises itself as a legitimate file to trick users into installing malware.",
+    "spyware": "Spyware secretly monitors your activities and steals information.",
+    "ddos": "A DDoS attack overwhelms a target server with excessive traffic to crash it.",
+    "cyberattack": "Cyberattacks include phishing, DDoS, malware, ransomware, SQL injection, and more.",
+    "sql injection": "SQL Injection is a database attack where hackers insert malicious queries.",
+    "vpn": "A VPN hides your online identity by routing your traffic through encrypted servers.",
+    "encryption": "Encryption protects data by converting it into unreadable code.",
+    "social engineering": "Social engineering tricks people into giving confidential information."
+  }
+}
